@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+
+# Datasets
+*.csv
+data/
+# VS Code
+.vscode/
+
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+
+
+# Build
+build/
+dist/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Docker
+*.tar
+
+# Secrets
+secrets.json
+
+# Temporary
+temp/
+tmp/

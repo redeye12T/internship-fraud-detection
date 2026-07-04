@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Internship Fraud Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Internship Fraud Detector</h1>
+
+    <form id="predictForm">
+
+        <input type="date" name="posting_date" required>
+
+        <input type="text" name="employment_type" placeholder="Employment Type" required>
+        <input type="text" name="work_mode" placeholder="Work Mode" required>
+        <input type="text" name="industry" placeholder="Industry" required>
+        <input type="text" name="location" placeholder="Location" required>
+
+        <input type="text" name="company_size" placeholder="Company Size" required>
+        <input type="number" name="company_age" placeholder="Company Age" required>
+
+        <input type="url" name="website" placeholder="Website">
+        <input type="email" name="recruiter_email" placeholder="Recruiter Email" required>
+
+        <textarea name="job_description" placeholder="Job Description" required></textarea>
+
+        <input type="number" name="stipend" placeholder="Stipend" required>
+        <input type="number" name="Recruiter_Experience" placeholder="Recruiter Experience" required>
+        <input type="number" name="Response_Time" placeholder="Response Time" required>
+        <input type="number" name="registration_fee" placeholder="Registration Fee" required>
+
+        <label>
+            LinkedIn Presence
+            <input type="checkbox" name="linkedin_presence">
+        </label>
+
+        <label>
+            Social Media Presence
+            <input type="checkbox" name="social_media_presence">
+        </label>
+
+        <label>
+            Verification Status
+            <input type="checkbox" name="verification_status">
+        </label>
+
+        <label>
+            Fake Certificate
+            <input type="checkbox" name="Fake_Certificate">
+        </label>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

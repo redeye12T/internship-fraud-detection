@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+scipy
+joblib
+catboost
+matplotlib
+plotly
+jinja2
+python-multipart
+pydantic
+python-dotenv
+requests
+language-tool-python
+email-validator
